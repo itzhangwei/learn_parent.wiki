@@ -12,11 +12,11 @@
 
 需要设置mysql的时区问题.按一下步骤设置mysql的时区.
 
-` show variables like '%time_zone%';` 显示时区
+` show variables like '%time_zone%';`显示时区#time_zone说明mysql使用system的时区，system_time_zone说明system使用CST时区
 
-` set GLOBAL time_zone = '+8:00';` 设置全局时区
+` set GLOBAL time_zone = '+8:00';` ##修改mysql全局时区为北京时间，即我们所在的东8区
 
-` set  time_zone = '+8:00';` 设置系统时区
+` set  time_zone = '+8:00';` ##修改当前会话时区
 
-` FLUSH PRIVILEGES;` 刷新mysql
+` FLUSH PRIVILEGES;` #立即生效
 
