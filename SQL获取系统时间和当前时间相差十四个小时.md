@@ -25,4 +25,4 @@
 在连接jdbcurl上设置连接的服务时区.如
 `jdbc.url=jdbc:mysql://localhost:3306/***?useUnicode=yes&characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull&serverTimezone=Asia/Shanghai`
 
-serverTimezone=Asia/Shanghai,设置连接的服务时区为上海时间
+`serverTimezone=Asia/Shanghai`,设置连接的服务时区为上海时间
